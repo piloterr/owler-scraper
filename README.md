@@ -15,8 +15,8 @@ Use it for lead generation, CRM enrichment, market mapping, investment research 
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Owler Company Info API](#owler-company-info-api) | `/v2/owler/company/info` | 1 | Retrieve detailed company intelligence from Owler, including revenue, employee count, CEO info, competitors, funding, and industry sectors. |
-| [Owler Search API](#owler-search-api) | `/v2/owler/search` | 1 | Search for companies on Owler by name or keyword, returning a list of matching companies with slugs, logos, domains, and profile URLs. |
+| [Owler Company Info API](#owler-company-info-api) | `/v2/owler/company/info` | 100 | Retrieve detailed company intelligence from Owler, including revenue, employee count, CEO info, competitors, funding, and industry sectors. |
+| [Owler Search API](#owler-search-api) | `/v2/owler/search` | 100 | Search for companies on Owler by name or keyword, returning a list of matching companies with slugs, logos, domains, and profile URLs. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Retrieve detailed company intelligence from Owler, including revenue, employee count, CEO info, competitors, funding, and industry sectors.
 
-`GET | POST https://api.piloterr.com/v2/owler/company/info` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/owler/company/info` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -216,7 +216,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Search for companies on Owler by name or keyword, returning a list of matching companies with slugs, logos, domains, and profile URLs.
 
-`GET | POST https://api.piloterr.com/v2/owler/search` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/owler/search` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -355,7 +355,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/owler/company/info` **1**, `/v2/owler/search` **1**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/owler/company/info` **100**, `/v2/owler/search` **100**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Owler API return?
 
